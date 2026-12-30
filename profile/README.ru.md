@@ -46,3 +46,5 @@ Android: вставьте список и следите за прогрессо
 [Документация CLI](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md) · [Документация Android](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.ru.md) · [Участвовать](https://github.com/trackfetch/trackfetch/blob/master/CONTRIBUTING.md) · [Сообщить о проблеме](https://github.com/trackfetch/trackfetch/issues)
 
 Используйте trackfetch только для материалов, которые имеете право скачивать.
+
+Проблемы безопасности: [сообщить об уязвимости](https://github.com/trackfetch/trackfetch/security/advisories/new). Лицензия: [GPL-3.0-or-later](https://github.com/trackfetch/trackfetch/blob/master/LICENSE).

@@ -46,3 +46,5 @@ Use one `Artist - Title` per line. Select an app above, then follow its quick st
 [CLI documentation](https://github.com/trackfetch/trackfetch#readme) · [Android documentation](https://github.com/trackfetch/trackfetch-android-gui#readme) · [Contribute](https://github.com/trackfetch/trackfetch/blob/master/CONTRIBUTING.md) · [Report an issue](https://github.com/trackfetch/trackfetch/issues)
 
 Use trackfetch only for material you have the right to download.
+
+Security reports: [report a vulnerability](https://github.com/trackfetch/trackfetch/security/advisories/new). Licensed under [GPL-3.0-or-later](https://github.com/trackfetch/trackfetch/blob/master/LICENSE).

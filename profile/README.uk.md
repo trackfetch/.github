@@ -46,3 +46,5 @@ Android: встав список і стеж за прогресом у заст
 [Документація CLI](https://github.com/trackfetch/trackfetch/blob/master/README.uk.md) · [Документація Android](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.uk.md) · [Долучитися](https://github.com/trackfetch/trackfetch/blob/master/CONTRIBUTING.md) · [Повідомити про проблему](https://github.com/trackfetch/trackfetch/issues)
 
 Використовуй trackfetch лише для матеріалів, які маєш право завантажувати.
+
+Проблеми безпеки: [повідомити про вразливість](https://github.com/trackfetch/trackfetch/security/advisories/new). Ліцензія: [GPL-3.0-or-later](https://github.com/trackfetch/trackfetch/blob/master/LICENSE).
