@@ -1,7 +1,9 @@
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="trackfetch — Your music. Your files. Your library." width="100%">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackfetch/.github/main/profile/assets/banner-dark.svg">
+    <img alt="trackfetch" src="https://raw.githubusercontent.com/trackfetch/.github/main/profile/assets/banner-light.svg" width="800">
+  </picture>
+</p>
 
 # Build your offline music library
 
