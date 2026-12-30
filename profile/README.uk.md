@@ -4,6 +4,13 @@
 
 <h1 align="center">trackfetch</h1>
 
+## Оберіть застосунок
+
+- **CLI для комп’ютера:** [встановити trackfetch](https://github.com/trackfetch/trackfetch/blob/master/README.uk.md) для Linux, macOS або Windows.
+- **Android:** [завантажити APK](https://github.com/trackfetch/trackfetch-android-gui/releases/latest) або прочитати [посібник](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.uk.md). APK підтримує arm64-v8a; перевірка на реальному пристрої ще попереду.
+- **Homebrew:** [встановлення через tap](https://github.com/trackfetch/homebrew-tap#install).
+
+
 <p align="center">
   <b>Текстовий файл із піснями на вході, MP3 з тегами та обкладинками на виході.</b>
 </p>

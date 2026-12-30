@@ -4,6 +4,13 @@
 
 <h1 align="center">trackfetch</h1>
 
+## Choose your app
+
+- **Desktop CLI:** [Install trackfetch](https://github.com/trackfetch/trackfetch#install) for Linux, macOS or Windows.
+- **Android:** [Get the APK](https://github.com/trackfetch/trackfetch-android-gui/releases/latest) or read the [Android guide](https://github.com/trackfetch/trackfetch-android-gui#readme). The published APK supports arm64-v8a; real-device verification is still pending.
+- **Homebrew:** [Install from our tap](https://github.com/trackfetch/homebrew-tap#install).
+
+
 <p align="center">
   <b>A text file of songs in, tagged MP3s with cover art out.</b>
 </p>
