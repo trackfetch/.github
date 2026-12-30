@@ -33,7 +33,7 @@
 
 [![Посмотри в действии](https://raw.githubusercontent.com/trackfetch/trackfetch/master/.github/assets/demo.svg)](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md)
 
-Android: вставьте список и следи за прогрессом в приложении.
+Android: вставь список и следи за прогрессом в приложении.
 
 <a href="https://github.com/trackfetch/trackfetch-android-gui#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackfetch/trackfetch-android-gui/main/.github/assets/screenshots/songs-dark.png"><img src="https://raw.githubusercontent.com/trackfetch/trackfetch-android-gui/main/.github/assets/screenshots/songs-light.png" alt="trackfetch Android — songs screen" width="200"></picture></a>
 
