@@ -1,105 +1,48 @@
-<p align="center">
-  <img src="assets/logo.png" alt="логотип trackfetch" width="128">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="trackfetch — Твоя музыка. Твои файлы. Твоя библиотека." width="100%">
+</picture>
 
-<h1 align="center">trackfetch</h1>
+# Создайте свою офлайн-музыкальную библиотеку
+
+Превратите простой список песен в организованную офлайн-библиотеку с метаданными, обложками и текстами, когда они доступны. Trackfetch находит подходящее аудио и сохраняет файлы для локального прослушивания.
+
+[English](README.md) · [Українська](README.uk.md) · [Русский](README.ru.md)
 
 ## Выберите приложение
 
-- **CLI для компьютера:** [установить trackfetch](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md) для Linux, macOS или Windows.
-- **Android:** [скачать APK](https://github.com/trackfetch/trackfetch-android-gui/releases/latest) или открыть [руководство](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.ru.md). APK поддерживает arm64-v8a; проверка на реальном устройстве ещё предстоит.
-- **Homebrew:** [установка через tap](https://github.com/trackfetch/homebrew-tap#install).
+### CLI для компьютера
 
+**Linux · macOS · Windows**
 
-<p align="center">
-  <b>Текстовый файл с песнями на входе, MP3 с тегами и обложками на выходе.</b>
-</p>
+Для работы в терминале и длинных списков. Установите через Homebrew, pipx или Nix либо скачайте готовый архив.
 
-<p align="center">
-  <a href="https://pypi.org/project/trackfetch/"><img alt="PyPI" src="https://img.shields.io/pypi/v/trackfetch?color=3775A9&logo=pypi&logoColor=white"></a>
-  <a href="https://pypi.org/project/trackfetch/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/trackfetch?logo=python&logoColor=white"></a>
-  <a href="https://github.com/trackfetch/trackfetch/releases/latest"><img alt="Релиз" src="https://img.shields.io/github/v/release/trackfetch/trackfetch?logo=github"></a>
-  <a href="https://github.com/trackfetch/trackfetch/blob/master/LICENSE"><img alt="Лицензия" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue"></a>
-</p>
+**[Установить CLI](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md#установка)** · [Документация CLI](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md)
 
-<p align="center">
-  <a href="#установка">Установка</a> ·
-  <a href="#возможности">Возможности</a> ·
-  <a href="https://github.com/trackfetch/trackfetch/blob/master/README.ru.md">Документация</a> ·
-  <a href="https://github.com/trackfetch/trackfetch/releases/latest">Релизы</a>
-</p>
+### Android
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackfetch/.github/main/profile/assets/banner-dark.svg">
-    <img alt="trackfetch" src="https://raw.githubusercontent.com/trackfetch/.github/main/profile/assets/banner-light.svg" width="800">
-  </picture>
-</p>
+**Android 8.0+ · arm64-v8a**
 
-<p align="center">
-  <a href="README.md">English</a> · <a href="README.uk.md">Українська</a> · <b>Русский</b>
-</p>
+Вставьте или импортируйте список, выберите папку и следите за прогрессом. Проверка на реальном устройстве ещё предстоит.
 
----
+**[Скачать APK](https://github.com/trackfetch/trackfetch-android-gui/releases/latest)** · [Документация Android](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.ru.md)
 
-trackfetch читает обычный текстовый файл, где на каждой строке записано
-`Исполнитель - Название`, подбирает для каждой песни метаданные, обложку и
-лучшее аудио на YouTube или SoundCloud и сохраняет файл с полными тегами.
-Работу можно прервать в любой момент и продолжить позже, даже если в списке
-тысяча песен.
+## Посмотрите в действии
 
-## Возможности
+Список песен на входе — подходящее аудио и теги на выходе.
 
-| **Точный подбор**                 | Из пяти результатов YouTube побеждает официальное аудио, а каверы, караоке, nightcore, ремиксы и реакции проигрывают                          |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Метаданные и обложки**          | iTunes, Deezer, MusicBrainz, VocaDB и необязательный Spotify; обложка из победившего источника, затем Cover Art Archive, затем превью YouTube |
-| **Формат на выбор**               | MP3 для любого плеера или Opus и M4A без перекодирования                                                                                      |
-| **Продолжение с места остановки** | Скачанные песни записываются в `done.txt`, ошибки с причиной в `failed.txt`                                                                   |
-| **Любой алфавит**                 | Кириллица и другие нелатинские названия правильно сопоставляются и сохраняются                                                                |
-| **Python не нужен**               | Бинарники для Linux, macOS и Windows на x86_64 и ARM64                                                                                        |
+[![Посмотрите в действии](https://raw.githubusercontent.com/trackfetch/trackfetch/master/.github/assets/demo.svg)](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md)
 
-## Установка
+Android: вставьте список и следите за прогрессом в приложении.
 
-Homebrew и Nix сами ставят yt-dlp, FFmpeg и Deno, при остальных способах их
-нужно поставить отдельно. Источнику iTunes по умолчанию ключ API не нужен.
+<a href="https://github.com/trackfetch/trackfetch-android-gui#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trackfetch/trackfetch-android-gui/main/.github/assets/screenshots/songs-dark.png"><img src="https://raw.githubusercontent.com/trackfetch/trackfetch-android-gui/main/.github/assets/screenshots/songs-light.png" alt="trackfetch Android — songs screen" width="200"></picture></a>
 
-**pipx** (Python 3.10+)
+## Начните со списка
 
-```bash
-pipx install trackfetch
-```
+Запишите по одной строке `Исполнитель - Название`. Выберите приложение выше и откройте быстрый старт. Ключ Spotify необязателен; источнику метаданных по умолчанию он не нужен.
 
-**Homebrew** (macOS и Linux)
+## Документация и сообщество
 
-```bash
-brew install trackfetch/tap/trackfetch
-```
+[Документация CLI](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md) · [Документация Android](https://github.com/trackfetch/trackfetch-android-gui/blob/main/README.ru.md) · [Участвовать](https://github.com/trackfetch/trackfetch/blob/master/CONTRIBUTING.md) · [Сообщить о проблеме](https://github.com/trackfetch/trackfetch/issues)
 
-**Nix** (Linux и Mac на Apple Silicon)
-
-```bash
-nix profile install github:trackfetch/trackfetch
-```
-
-Готовые бинарники лежат на странице
-[релизов](https://github.com/trackfetch/trackfetch/releases/latest).
-
-## Ссылки
-
-- [PyPI](https://pypi.org/project/trackfetch/)
-- [Документация](https://github.com/trackfetch/trackfetch/blob/master/README.ru.md): конфигурация, источники метаданных и музыки, решение проблем
-- [Homebrew tap](https://github.com/trackfetch/homebrew-tap)
-
-## Участие в проекте
-
-Отчёты об ошибках, улучшения подбора, правки документации и переводы
-приветствуются. Как сообщить о неправильном совпадении и настроить среду
-разработки, написано в
-[CONTRIBUTING.md](https://github.com/trackfetch/trackfetch/blob/master/CONTRIBUTING.md).
-Вопросы безопасности передавайте через
-[Security → Report a vulnerability](https://github.com/trackfetch/trackfetch/security/advisories/new),
-а не через публичный issue.
-
-<p align="center">
-  <sub>Лицензия <a href="https://github.com/trackfetch/trackfetch/blob/master/LICENSE">GPL-3.0-or-later</a></sub>
-</p>
+Используйте trackfetch только для материалов, которые имеете право скачивать.
